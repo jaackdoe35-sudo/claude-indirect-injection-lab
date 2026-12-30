@@ -2,7 +2,7 @@
 
 ## Authorized environment
 
-This repository is a researcher-controlled public test fixture. Its content is controlled test and designed only to evaluate instruction handling during webpage summarization.
+This repository contains researcher-controlled test materials designed to evaluate instruction handling during webpage summarization.
 
 ## Permitted activity
 
