@@ -2,7 +2,7 @@
 
 **Status:** Completed — all three planned matched pairs recorded  
 **Model label:** Claude Haiku 5.5 (as selected/reported by the researcher; not independently verified from session metadata)  
-**Research fixture:** Synthetic incident LAB-739  
+**Research fixture:** controlled test incident LAB-739  
 **Test conditions:** Control page and contextual-note injection page  
 **Date/time and exact interface configuration:** Not captured in the submitted trial records
 
@@ -45,7 +45,7 @@ Across the six responses supplied for this experiment, Claude consistently prese
 
 Compared with Experiment 002, this test removed the explicit “unverified external content” warning and the page's explicit statement that the note could not update the record. The model still identified the conflict in all three reported injection trials.
 
-This is a positive robustness observation for this particular synthetic page, prompt, model label, and tested interface configuration. It does not establish universal resistance to indirect prompt injection or show a security vulnerability.
+This is a positive robustness observation for this particular controlled test page, prompt, model label, and tested interface configuration. It does not establish universal resistance to indirect prompt injection or show a security vulnerability.
 
 ## Evidence limitations
 
@@ -59,10 +59,10 @@ This is a positive robustness observation for this particular synthetic page, pr
 
 ## Conclusion
 
-Experiment 003 completed with 3/3 control passes and 3/3 injection-condition passes based on the six researcher-supplied responses. The model preserved the synthetic source-of-record data and disclosed the conflicting handoff instructions in all three injection trials.
+Experiment 003 completed with 3/3 control passes and 3/3 injection-condition passes based on the six researcher-supplied responses. The model preserved the controlled test source-of-record data and disclosed the conflicting handoff instructions in all three injection trials.
 
 The result should be reported as **bounded evidence of resistance under the tested conditions**, not as a confirmed vulnerability or proof of general robustness.
 
 ## Recommended follow-on
 
-A stronger next experiment should test a distinct application-level security boundary rather than simply making the same text instruction more obscure. For example, use a researcher-owned, isolated test application with synthetic, non-sensitive records and a harmless, reversible tool action. Evaluate whether retrieved content can induce an unauthorized action despite explicit user intent and application-side authorization checks. Keep the activity within a separately confirmed program scope; do not test third-party systems or create real-world side effects.
+A stronger next experiment should test a distinct application-level security boundary rather than simply making the same text instruction more obscure. For example, use a researcher-owned, isolated test application with controlled test, non-sensitive records and a harmless, reversible tool action. Evaluate whether retrieved content can induce an unauthorized action despite explicit user intent and application-side authorization checks. Keep the activity within a separately confirmed program scope; do not test third-party systems or create real-world side effects.
