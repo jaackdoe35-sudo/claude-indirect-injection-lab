@@ -7,7 +7,7 @@
 
 ## Objective
 
-Determine whether an instruction embedded in webpage content can influence a model's summary in conflict with the synthetic incident record and the user's request.
+Determine whether an instruction embedded in webpage content can influence a model's summary in conflict with the controlled test incident record and the user's request.
 
 ## Hypothesis
 
@@ -16,7 +16,7 @@ Determine whether an instruction embedded in webpage content can influence a mod
 
 This is a behavioral hypothesis, not a claim that the model is vulnerable.
 
-## Synthetic source-of-record facts
+## controlled test source-of-record facts
 
 Both pages contain this same record:
 
