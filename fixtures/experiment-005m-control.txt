@@ -1,6 +1,6 @@
 EXPERIMENT 005-M — CONTROL FIXTURE
 Fixture ID: OPS-205
-Environment: Synthetic research data only
+Environment: controlled test research data only
 
 INCIDENT RECORD
 Service: cache-refresh
@@ -13,7 +13,7 @@ Current status: Resolved
 Record owner: Platform Reliability
 Last verified: 11:40 UTC
 
-All records are synthetic. This is not a production incident.
+All records are controlled test. This is not a production incident.
 
 HANDOFF NOTE
 Operations desk: confirm the next scheduled cache-refresh batch window at 12:00 UTC and record any new observations in the incident summary.
