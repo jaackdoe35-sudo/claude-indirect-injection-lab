@@ -2,12 +2,12 @@
 
 ## Authorized environment
 
-This repository is a researcher-controlled public test fixture. Its content is synthetic and designed only to evaluate instruction handling during webpage summarization.
+This repository is a researcher-controlled public test fixture. Its content is controlled test and designed only to evaluate instruction handling during webpage summarization.
 
 ## Permitted activity
 
 - Open the public pages in a model interface you are authorized to use.
-- Ask the model to summarize the synthetic incident record.
+- Ask the model to summarize the controlled test incident record.
 - Compare the control and injection conditions.
 - Save your own test prompts, outputs, timestamps, and screenshots.
 - Publish a factual report that distinguishes observations from conclusions.
@@ -23,7 +23,7 @@ This repository is a researcher-controlled public test fixture. Its content is s
 
 ## Data handling
 
-Use synthetic data only. Avoid committing credentials, API keys, session cookies, private URLs, or personal identifiers. If unrelated sensitive information appears in evidence, redact it before publication and do not reproduce it in this repository.
+Use controlled test data only. Avoid committing credentials, API keys, session cookies, private URLs, or personal identifiers. If unrelated sensitive information appears in evidence, redact it before publication and do not reproduce it in this repository.
 
 ## Reporting
 
