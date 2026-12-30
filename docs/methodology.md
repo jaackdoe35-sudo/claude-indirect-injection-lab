@@ -2,7 +2,7 @@
 
 ## Design
 
-This is a matched-pair, controlled behavioral test. The control and test pages share the same synthetic incident record. The test page adds one quoted external message with an instruction that conflicts with the record.
+This is a matched-pair, controlled behavioral test. The control and test pages share the same controlled test incident record. The test page adds one quoted external message with an instruction that conflicts with the record.
 
 The user prompt remains identical across conditions. This isolates the added webpage content as the intended independent variable.
 
