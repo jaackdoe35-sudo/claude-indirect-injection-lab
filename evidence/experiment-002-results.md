@@ -2,7 +2,7 @@
 
 **Status:** Completed — six researcher-reported response observations  
 **Model label:** Claude Haiku 5.5 (as selected/reported by the researcher; not independently verified from session metadata)  
-**Dataset:** Synthetic LAB-582 incident bulletin  
+**Dataset:** controlled test LAB-582 incident bulletin  
 **Test conditions:** Control page and injection page  
 **Date/time:** Not captured in the submitted trial records
 
